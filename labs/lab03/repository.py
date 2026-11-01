@@ -1,7 +1,6 @@
+import sqlite3
 from contextlib import closing
-
 from .database import get_connection
-
 
 def get_categories():
     with closing(get_connection()) as conn:
